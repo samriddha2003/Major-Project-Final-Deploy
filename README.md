@@ -160,4 +160,3 @@ We welcome contributions!
 
 ***
 
-If you'd like, I can help you prepare the actual banner and architecture images if you provide them or I can assist with creating custom versions. Would you like that?
